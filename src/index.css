@@ -1,0 +1,13 @@
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  background-color: #f5f7fa;
+  font-family: 'Poppins', sans-serif;
+}
+
+.centerBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
